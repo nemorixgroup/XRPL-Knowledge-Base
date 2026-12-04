@@ -92,14 +92,14 @@ docs-sdk/
 | [AMM Deposit](https://github.com/nemorixgroup/XRPL-Knowledge-Base/blob/main/docs-sdk/phase-5/amm-deposit/README.md) | AMMDeposit & XrplAmmDeposit | ✅ Done |
 | [AMM Withdraw](https://github.com/nemorixgroup/XRPL-Knowledge-Base/blob/main/docs-sdk/phase-5/amm-withdraw/README.md) | AMMWithdraw & XrplAmmWithdraw | ✅ Done |
 | [AMM Vote](https://github.com/nemorixgroup/XRPL-Knowledge-Base/blob/main/docs-sdk/phase-5/amm-vote/README.md) | AMMVote & XrplAmmVote | ✅ Done |
-| AMM Bid | AMMBid | 🔄 Next |
-| Phase 5 Closing Audit | Error handling review, test consolidation | ⏳ Pending |
+| [AMM Bid](https://github.com/nemorixgroup/XRPL-Knowledge-Base/blob/main/docs-sdk/phase-5/amm-bid/README.md) | AMMBid & XrplAmmBid | ✅ Done |
+| [Phase 5 Closing Audit](https://github.com/nemorixgroup/XRPL-Knowledge-Base/blob/main/docs-sdk/phase-5/closing-audit/README.md) | Error handling review, test consolidation | ✅ Done |
 
 ## Phase 6 - Conditionals & Channels
 
 | Feature | Description | Status |
 |---------|--------------|--------|
-| Escrow | Create/Finish/Cancel, crypto-conditions | ⏳ Pending |
+| Escrow | Create/Finish/Cancel, crypto-conditions | 🔄 Next  |
 | Payment Channels | Create/Fund/Claim | ⏳ Pending |
 | Checks | Create/Cash/Cancel | ⏳ Pending |
 | Phase 6 Closing Audit | Error handling review, test consolidation | ⏳ Pending |
