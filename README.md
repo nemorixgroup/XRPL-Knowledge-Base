@@ -63,8 +63,8 @@ no unverified code.
 | Phase 2 - Addresses | ✅ Done |
 | Phase 3 - Connection Layer | ✅ Done |
 | Phase 4 - Core Transactions | ✅ Done |
-| Phase 5 - DEX & Cross-Currency | 🔄 In progress |
-| Phase 6 - Conditionals & Channels | ⏳ Pending |
+| Phase 5 - DEX & Cross-Currency | ✅ Done |
+| Phase 6 - Conditionals & Channels | 🔄 In progress |
 | Phase 7 - Tokenization | ⏳ Pending |
 | Phase 8 - Account Security & Compliance | ⏳ Pending |
 
@@ -179,5 +179,5 @@ If this project is useful to you or your team, consider supporting its developme
 
 ---
  
-*Last updated*: **September 2026**  
+*Last updated*: **December 2026**  
 *Maintained by: [Miguel Fagundez](https://github.com/miguelfagundez) & [Nemorix Group, LLC](https://github.com/nemorixgroup)*
